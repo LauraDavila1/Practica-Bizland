@@ -1,0 +1,113 @@
+body{
+    background-color: beige;
+}
+
+.topbar{
+    background-color: #106eea;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#topbar a{
+    color: white;
+    text-decoration: none;
+}
+
+#topbar i{
+    margin-left: 10px;
+}
+
+#menu{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#menu a{
+    color: black;
+    text-decoration: none;
+}
+
+.textomediano{
+    font-size: 30px !important;
+    font-weight: bold;
+}
+
+#hero{
+    background-image: url("../img/imagen_pag_S6.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+}
+
+.azulito{
+    color: #106eea;
+}
+
+.sombras{
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+#info-extra{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.margen{
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+
+.icono-grande{
+    font-size: 50px;
+    color: #106eea;
+}
+.margen_30{
+    margin: 30px;
+}
+
+.margen_lados-20{
+    margin-left: 20px;
+}
+
+.titulo_pequeno_azul{
+    color: #106eea;
+    font-weight: bold;
+}
+
+#about-us{
+    padding-top: 130px;
+    padding-bottom: 130px;
+    background-color: #f5f9ff;
+}
+
+.footer-padding{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.margen_lados10{
+    padding-left: 10px;
+}
+
+.background_seccion2{
+    background-color: aliceblue;
+}
+
+.hero2{
+    background-color: #106eea;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.margen_arriba_abajo{
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.margen-10izquierda{
+    padding-left: 10px;
+}
